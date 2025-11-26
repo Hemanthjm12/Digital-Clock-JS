@@ -1,0 +1,38 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background: linear-gradient(to right, #e78484, #d8d0ca);
+    font-family: 'Arial', sans-serif;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #b0eeed;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    padding: 20px;
+}
+
+.clock {
+    text-align: center;
+}
+
+.time {
+    font-size: 70px;
+    color: #333;
+}
+
+#hour, #minute, #second {
+    font-weight: bold;
+    color: #431bc7;
+}
+
+#am-pm {
+    font-size: 1.5rem;
+    color: #e74c3c;
+}
